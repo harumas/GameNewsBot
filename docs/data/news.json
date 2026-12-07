@@ -1,141 +1,195 @@
 {
-  "generated_at": "2026-12-06T04:45:03.489791",
+  "generated_at": "2026-12-07T05:03:24.387943",
   "poem": "",
   "articles": [
     {
-      "title": "「白銀の城」，ガチャ100回分以上のリリース記念特典や★5キャラクターの獲得特典を発表。コナン・ドイル財団とのグローバルコラボ企画も",
-      "url": "https://www.4gamer.net/games/908/G090896/20261204059/",
-      "source": "4Gamer.net",
-      "category": "other",
-      "importance": "high",
-      "published": "2026-12-05T12:30:00",
-      "image": "https://www.4gamer.net/games/908/G090896/20261204059/SS/001.jpg"
-    },
-    {
-      "title": "邪教の生贄にされた妹の魂を救うため，兄は事件の現場へ。台湾の古いアパートが舞台の一人称ホラー「生贄のアパート」を試遊［G-EIGHT］",
-      "url": "https://www.4gamer.net/games/008/G100821/20261206011/",
-      "source": "4Gamer.net",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-06T04:34:32",
-      "image": "https://www.4gamer.net/games/008/G100821/20261206011/SS/002.jpg"
-    },
-    {
-      "title": "「ラストオリジン2」を見てきた，19禁の秘密の部屋で。「1」よりもさらに際どくなる，という際どさとは何なのか，聞いてきた［AGF2026］",
-      "url": "https://www.4gamer.net/games/633/G063389/20261206005/",
-      "source": "4Gamer.net",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-06T03:54:13",
-      "image": "https://www.4gamer.net/games/633/G063389/20261206005/SS/009.jpg"
-    },
-    {
-      "title": "ボスは，ヒーローが1人動くたびに動く。Mike Morhaime氏が手がける「Shadowstone」は，立ち位置で勝負が決まるタクティカルローグライト［G-EIGHT］",
-      "url": "https://www.4gamer.net/games/064/G106429/20261206006/",
-      "source": "4Gamer.net",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-06T03:48:34",
-      "image": "https://www.4gamer.net/games/064/G106429/20261206006/SS/003.jpg"
-    },
-    {
-      "title": "男性向けタイトルに強いWemade Connect，新作を日本へ次々に投入。「ロストソード」は事前登録を受付中，「OZ」は日本でサービス終了したあのタイトルが男性向けに生まれ変わる！?［AGF2026］",
-      "url": "https://www.4gamer.net/games/037/G103729/20261206001/",
-      "source": "4Gamer.net",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-06T02:52:47",
-      "image": "https://www.4gamer.net/games/037/G103729/20261206001/SS/004.jpg"
-    },
-    {
-      "title": "精霊使役お宿経営シム『Mononoke Inn』発表。小さいお手伝いさんをたくさん従え料理や掃除に「おもてなし」もお願い、寂れた旅館を蘇らせる",
-      "url": "https://automaton-media.com/articles/newsjp/20261206-483029/",
+      "title": "ホヨバ新作、アニマと冒険するRPG『崩壊：ネクサスアニマ』は、暴力沙汰も悪事も金儲けも「アニマ」頼み。大いなる力をしょうもないことに使える、自由な大都会共存生活",
+      "url": "https://automaton-media.com/articles/reportjp/hna-20261204-482452/",
       "source": "Automaton",
       "category": "other",
       "importance": "high",
-      "published": "2026-12-06T02:21:08",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483029-header.jpg"
+      "published": "2026-12-07T03:00:10",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/hna-20261204-482452-header.jpg"
     },
     {
-      "title": "注目の探偵オープンワールド『白銀の城』、限定ガチャの“天井”は100回。「コナン・ドイル財団」とのコラボなどいろいろ発表された、リリース直前特別番組まとめ",
-      "url": "https://automaton-media.com/articles/newsjp/20261205-483021/",
+      "title": "美少女レースRPG『無限速』発表。自動車っぽい「エンジンガール」たちがレースバトル、元『ドールズフロントライン』開発者が手がける",
+      "url": "https://automaton-media.com/articles/newsjp/20261207-483142/",
       "source": "Automaton",
       "category": "other",
       "importance": "high",
-      "published": "2026-12-05T12:30:08",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261205-483021-header.jpg"
+      "published": "2026-12-07T04:32:16",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261207-483142-header.jpg"
     },
     {
-      "title": "名作FPS『Thief』スピンオフ・デッキ構築ステルスゲーム『Thief: Reign of Ash』発表。『Thief』オリジナルクリエイターによる、異色のシリーズ新作",
-      "url": "https://automaton-media.com/articles/newsjp/thief-reign-of-ash-20261205-482995/",
+      "title": "ほのぼの重機建築サンドボックス『Diggerdale』発表。“掘ったら水が流れ込む”こだわり水流システム採用、家づくりも人助けもゴリゴリの重機におまかせ",
+      "url": "https://automaton-media.com/articles/newsjp/20261207-483123/",
       "source": "Automaton",
       "category": "other",
       "importance": "high",
-      "published": "2026-12-05T08:01:11",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/thief-reign-of-ash-20261205-482995-header.jpg"
+      "published": "2026-12-07T03:15:29",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261207-483123-header_1.jpg"
     },
     {
-      "title": "PS5『マーベル ウルヴァリン』無料大型アプデ発表、いきなり配信開始。“ボスラッシュ”追加、バトル向け新テクニックも登場で戦闘要素ががっつり強化",
-      "url": "https://automaton-media.com/articles/newsjp/20261205-482968/",
+      "title": "『鳴潮』開発元の新作『バーン・ノア・ブレイズ』発表。『星のカービィ ワールドビヨンド』は来年3月4日発売。今週の見逃せないゲーム記事7選",
+      "url": "https://automaton-media.com/articles/newsjp/20261206-483065/",
       "source": "Automaton",
       "category": "other",
       "importance": "high",
-      "published": "2026-12-05T02:21:30",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261205-482968-header.jpg"
+      "published": "2026-12-06T08:04:34",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261206-483056-header-1.jpg"
     },
     {
-      "title": "寿司食べないと死ぬゲーム待望の新作『そろそろ寿司を食べないと死ぬぜ！ ジ・アース』正式発表。クラファン700万円超、寿司食べアクションの新境地",
-      "url": "https://automaton-media.com/articles/newsjp/20261204-482899/",
+      "title": "“フレンドスロップ”系ゲーム、「人気作のプレイヤー被りまくり」とのデータ分析。『PEAK』を遊ぶ人の約60％が『R.E.P.O.』も遊んでる",
+      "url": "https://automaton-media.com/articles/newsjp/20261207-483141/",
       "source": "Automaton",
       "category": "other",
-      "importance": "high",
-      "published": "2026-12-04T11:45:15",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261204-482899-header.jpg"
+      "importance": "normal",
+      "published": "2026-12-07T05:01:34",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261207-483141-header.jpg"
     },
     {
-      "title": "ゲームフリーク完全新作『雨のちハレ女』にToby Fox氏と佐藤仁美氏が音楽で参加！豪華ゲストクリエイター陣が発表",
-      "url": "https://news.denfaminicogamer.jp/news/261205k",
+      "title": "【60%オフ】夜の海に潜む“何か”におびえながら釣りをするゲーム『DREDGE』がSteamで1120円のセール中。4万8000件以上のレビューで「圧倒的に好評」を獲得した人気作",
+      "url": "https://news.denfaminicogamer.jp/news/261207m",
       "source": "電ファミニコゲーマー",
       "category": "other",
       "importance": "high",
-      "published": "2026-12-05T13:27:15",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/sub5-17.jpg"
+      "published": "2026-12-07T03:29:27",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_70f88014423ed93eaa111c0d0daca2c500f76908.1920x1080.jpg"
     },
     {
-      "title": "『アメイジング・デジタル・サーカス』完全新作ミニアニメ『サイドショー』が発表。第1話は海外時間12月11日に公開へ",
-      "url": "https://news.denfaminicogamer.jp/news/261205i",
-      "source": "電ファミニコゲーマー",
-      "category": "other",
-      "importance": "high",
-      "published": "2026-12-05T09:01:52",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/maxresdefault-4.jpg"
-    },
-    {
-      "title": "【50％オフ】『花より男子』や『NANA』など50％オフとなる大型クーポンセール開催中！『ママレード・ボーイ』や『ちびまる子ちゃん』などの往年の名作まで多数対象",
-      "url": "https://news.denfaminicogamer.jp/news/261206g",
+      "title": "あの「イルカがせめてきたぞっ」が実写映画化。SFパニック映画として2027年1月8日より全国ロードショー、海を汚した人類に怒りを向けるイルカたちとの戦いの結末は……！？",
+      "url": "https://news.denfaminicogamer.jp/news/261207i",
       "source": "電ファミニコゲーマー",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-06T04:00:04",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/9fd641b82e6ba2920480431ca2f23e09.jpg"
+      "published": "2026-12-07T05:00:10",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/iruka-sub.jpg"
     },
     {
-      "title": "『ヒカルの碁』『るろ剣』『こち亀』Kindle版が「50％オフ」となる超お得なクーポンセール開催中！あの名作をまとめ買いする大チャンス",
-      "url": "https://news.denfaminicogamer.jp/news/261206f",
+      "title": "アニメ『攻殻機動隊 THE GHOST IN THE SHELL』フチコマのもちもちキーホルダーや素子のTシャツが当たるオンラインくじが登場",
+      "url": "https://news.denfaminicogamer.jp/news/261207o",
       "source": "電ファミニコゲーマー",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-06T03:38:54",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/A-18.jpg"
+      "published": "2026-12-07T04:49:37",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/main-18.jpg"
     },
     {
-      "title": "【半額】『逃げ上手の若君』『魔人探偵脳噛ネウロ』『暗殺教室』Kindle版がどれも“全巻50％オフ”のクーポンセール開催中。松井優征氏による人気作がそろって安い",
-      "url": "https://news.denfaminicogamer.jp/news/261206c",
+      "title": "『アストラエ・オラティオ』ディレクターに聞いた、国で違う“愛されキャラ”。直近は日本で儚げな「文月永久」、北米でギャル「糸之式七瀬」が1番人気",
+      "url": "https://news.denfaminicogamer.jp/kikakuthetower/261207a",
       "source": "電ファミニコゲーマー",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-06T01:30:47",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/nigewaka.jpg"
+      "published": "2026-12-07T04:34:45",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/9a71e1be7d05ff41dce741980ac3b973.png"
+    },
+    {
+      "title": "『アベンジャーズ/エンドゲーム』12月29日に地上波初放送！フジテレビ系にて“本編ノーカット”で公開へ",
+      "url": "https://news.denfaminicogamer.jp/news/261207n",
+      "source": "電ファミニコゲーマー",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-07T03:53:42",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HYtDm1tbcAAIusx.jpg"
+    },
+    {
+      "title": "「Vulkan」に移行した『ドラゴンクエストウォーク』、スキル演出中に60fpsに届かないフレームの割合が59%→4%に。Googleがブログ記事で解説",
+      "url": "https://gamemakers.jp/article/2026_12_07_153103/",
+      "source": "ゲームメーカーズ",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-07T04:51:53",
+      "image": null
+    },
+    {
+      "title": "『ゼルダの伝説 時のオカリナ』『めっちゃカメレオン』もノミネート。「The Game Awards 2026」授賞式を日本語字幕付きで配信。12/11（金）午前9時半からニコ生で",
+      "url": "https://gamemakers.jp/article/2026_12_07_153088/",
+      "source": "ゲームメーカーズ",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-07T03:48:15",
+      "image": null
+    },
+    {
+      "title": "「ファイアーエムブレム 万紫千紅 エキスパンション・パス」第2弾，12月16日午前中に発売。無料アップデートも同日配信",
+      "url": "https://www.4gamer.net/games/945/G094545/20261207004/",
+      "source": "4Gamer.net",
+      "category": "other",
+      "importance": "high",
+      "published": "2026-12-07T03:08:46",
+      "image": "https://www.4gamer.net/games/945/G094545/20261207004/SS/005.jpg"
+    },
+    {
+      "title": "出展社数も来場者数も急成長。台湾のインディーゲームイベント「G-EIGHT」創設者インタビュー［G-EIGHT］",
+      "url": "https://www.4gamer.net/games/991/G999110/20261207002/",
+      "source": "4Gamer.net",
+      "category": "other",
+      "importance": "high",
+      "published": "2026-12-07T02:57:54",
+      "image": "https://www.4gamer.net/games/991/G999110/20261207002/SS/014.jpg"
+    },
+    {
+      "title": "歴代の名車が少女の姿に！ 3人の「エンジンガール」を率い，世界的なレースに挑む。新作レーシングRPG「無限速」発表，実機映像を含むPVも公開",
+      "url": "https://www.4gamer.net/games/063/G106374/20261204019/",
+      "source": "4Gamer.net",
+      "category": "other",
+      "importance": "high",
+      "published": "2026-12-07T02:44:52",
+      "image": "https://www.4gamer.net/games/063/G106374/20261204019/SS/002.jpg"
+    },
+    {
+      "title": "人間であれば誰でもいい。採用担当として，履歴書を確認していく異変探しゲーム「履歴死ョ」，Steamで12月10日にリリース",
+      "url": "https://www.4gamer.net/games/064/G106439/20261207008/",
+      "source": "4Gamer.net",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-07T04:39:46",
+      "image": "https://www.4gamer.net/games/064/G106439/20261207008/SS/005.jpg"
+    },
+    {
+      "title": "見下ろし視点のオープンワールド型サバイバルホラー「Hearts Gone Black」，20分超のゲームプレイトレイラーが公開に",
+      "url": "https://www.4gamer.net/games/064/G106440/20261207009/",
+      "source": "4Gamer.net",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-07T04:30:10",
+      "image": "https://www.4gamer.net/games/064/G106440/20261207009/SS/001.jpg"
+    },
+    {
+      "title": "2026年第2弾　背景・プロップ部門　結果発表！ 優秀賞&審査員講評コメント一挙公開  - 連載",
+      "url": "https://cgworld.jp/regular/whosnextbg2026v2.html",
+      "source": "CGWORLD",
+      "category": "other",
+      "importance": "high",
+      "published": "2026-12-06T10:12:27",
+      "image": "https://cgworld.jp/regular/assets_c/2026/12/WHOSNEXT_202602_backs-thumb-800x450-91946.jpg"
+    },
+    {
+      "title": "第4回（前篇）：モーションアクターの現場での判断 〜何を確認して現場に入るか？ - 連載",
+      "url": "https://cgworld.jp/regular/motion-capture04a.html",
+      "source": "CGWORLD",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-07T01:00:20",
+      "image": "https://cgworld.jp/regular/assets_c/2026/11/motioncapture_4-1-thumb-1000x563-90598.png"
+    },
+    {
+      "title": "「Unite Tokyo 2026」セッションの講演スライド公開　最新のライティング技術からゲーム開発におけるAI活用、商業ゲーム制作事例まで - ニュース",
+      "url": "https://cgworld.jp/flashnews/01-202612-UniteTokyo.html",
+      "source": "CGWORLD",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-06T22:27:10",
+      "image": "https://cgworld.jp/flashnews/assets_c/2026/12/UniteTokyo-01-thumb-1920x1080-92090.jpg"
+    },
+    {
+      "title": "adjoe、日本累計売上100億円突破　「エンゲージメント・テクノロジー」へリブランディング",
+      "url": "https://www.gamebusiness.jp/article/2026/12/06/29027.html",
+      "source": "GameBusiness.jp",
+      "category": "other",
+      "importance": "high",
+      "published": "2026-12-06T10:00:04",
+      "image": "https://www.gamebusiness.jp/imgs/ogp_f/207925.jpg"
     },
     {
       "title": "音楽ソフト・配信売上、2026年1月～9月は前年比103%の3,043億円―ストリーミングが牽引",
@@ -156,13 +210,13 @@
       "image": "https://www.gamebusiness.jp/imgs/ogp_f/207986.jpg"
     },
     {
-      "title": "期待のPCゲーム20選に加えて多数のワールドプレミアも！「PC Gaming Show: Most Wanted 2026」発表内容ひとまとめ",
-      "url": "https://www.gamebusiness.jp/article/2026/12/05/29010.html",
+      "title": "NVIDIA、内部統制の「重要な不備」で年次業績報告書を提出延期。CEO調査と輸出規制問題が影響",
+      "url": "https://www.gamebusiness.jp/article/2026/12/06/29026.html",
       "source": "GameBusiness.jp",
       "category": "other",
-      "importance": "high",
-      "published": "2026-12-05T01:00:03",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/207652.jpg"
+      "importance": "normal",
+      "published": "2026-12-06T09:14:11",
+      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208020.png"
     },
     {
       "title": "ミンカブに不正アクセス、個人情報漏洩15万件超と判明―金融機関連携情報は当初の19,000件から48,867件に拡大",
@@ -174,24 +228,6 @@
       "image": "https://www.gamebusiness.jp/imgs/ogp_f/207988.png"
     },
     {
-      "title": "マクアケ、台湾ZECZECと提携―日本企業の台湾進出と相互展開を支援",
-      "url": "https://www.gamebusiness.jp/article/2026/12/06/29021.html",
-      "source": "GameBusiness.jp",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-05T21:30:03",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/207991.jpg"
-    },
-    {
-      "title": "「GTA6」のプレイヤーは「金の使い道」を求めているが、彼らが本当に望んでいるのはまったく別のゲームだ",
-      "url": "https://jp.ign.com/grand-theft-auto-vi/84732/gta6",
-      "source": "IGN Japan",
-      "category": "other",
-      "importance": "high",
-      "published": "2026-12-04T06:02:12",
-      "image": "https://sm.ign.com/ign_jp/feature/g/gta-6-play/gta-6-players-want-more-things-to-spend-money-on-but-what-th_36f8.jpg"
-    },
-    {
       "title": "探偵が主人公の『白銀の城』、コナン・ドイル財団とのコラボを発表",
       "url": "https://jp.ign.com/silver-palace/84736/",
       "source": "IGN Japan",
@@ -199,78 +235,6 @@
       "importance": "high",
       "published": "2026-12-05T12:15:49",
       "image": "https://sm.ign.com/ign_jp/screenshot/default/55-17-screenshot_xntv.png"
-    },
-    {
-      "title": "「Cronos: Lazarus」レビュースクリーンショット",
-      "url": "https://jp.ign.com/cronos-lazarus/84729/cronos-lazarus",
-      "source": "IGN Japan",
-      "category": "other",
-      "importance": "high",
-      "published": "2026-12-04T10:34:49",
-      "image": "https://sm.ign.com/ign_jp/gallery/c/cronos-laz/cronos-lazarus-review-screens_x8w5.jpg"
-    },
-    {
-      "title": "オーディオテクニカのワイヤレスイヤホン「ATH-TWX9MK2」が23%オフでセール中【Amazon ブラックフライデー】",
-      "url": "https://jp.ign.com/gaming-device/84711/ath-twx9mk223amazon",
-      "source": "IGN Japan",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-04T10:33:44",
-      "image": "https://sm.ign.com/ign_jp/screenshot/default/1_fq54.png"
-    },
-    {
-      "title": "Appleのスマートウォッチ「Apple Watch SE 3」が厳選目玉商品として最大15%オフでセール中【Amazon ブラックフライデー】",
-      "url": "https://jp.ign.com/gaming-device/84700/appleapple-watch-se-315amazon",
-      "source": "IGN Japan",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-04T10:25:39",
-      "image": "https://sm.ign.com/ign_jp/screenshot/default/1_4qem.png"
-    },
-    {
-      "title": "「CLIP STUDIO PAINT」ver.5.2で3D頭部モデルへのテクスチャペイントが可能に。今週のゲーム開発関連ツールまとめ",
-      "url": "https://gamemakers.jp/article/2026_12_05_153075/",
-      "source": "ゲームメーカーズ",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-05T01:58:32",
-      "image": null
-    },
-    {
-      "title": "「Steam Nextフェス」中止決定の翌日に、itch.ioが「新作ゲーム・デモ紹介フェス」開催をアナウンス。参加タイトルを2/16（火）午前3時まで募集",
-      "url": "https://gamemakers.jp/article/2026_12_04_153008/",
-      "source": "ゲームメーカーズ",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-04T11:00:39",
-      "image": null
-    },
-    {
-      "title": "OpenAIの「dots」、ChatGPT Plusでも利用可能に。Codexや外部アプリと連携し、専用のクラウド上でタスクを自律的に実行可能",
-      "url": "https://gamemakers.jp/article/2026_12_04_153003/",
-      "source": "ゲームメーカーズ",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-04T07:23:14",
-      "image": null
-    },
-    {
-      "title": "Godot製ゲームをコンソール移植できるミドルウェア「W4 Consoles」が無償化へ。2027年にリリース予定",
-      "url": "https://gamemakers.jp/article/2026_12_04_153018/",
-      "source": "ゲームメーカーズ",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-04T06:05:59",
-      "image": null
-    },
-    {
-      "title": "「CAPCOM オープンカンファレンス RE:2026」セッション動画＆スライドを公開　RE ENGINEの最新技術とゲーム開発事例を紹介 - ニュース",
-      "url": "https://cgworld.jp/flashnews/01-202612-CAPCOM-RE.html",
-      "source": "CGWORLD",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-04T22:52:41",
-      "image": "https://cgworld.jp/flashnews/assets_c/2026/12/CAPCOM_RE-01-thumb-1920x1008-91924.jpg"
     }
   ]
 }
