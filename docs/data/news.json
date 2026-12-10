@@ -1,231 +1,258 @@
 {
-  "generated_at": "2026-12-09T08:27:00.445325",
+  "generated_at": "2026-12-10T11:57:53.185602",
   "poem": "",
   "articles": [
     {
-      "title": "終末世界で農場を築くオープンワールド・サバイバルゲーム『Echoranch』が発表。2027年にSteamで早期アクセス配信を予定",
-      "url": "https://news.denfaminicogamer.jp/news/2612092j",
-      "source": "電ファミニコゲーマー",
-      "category": "other",
-      "importance": "high",
-      "published": "2026-12-09T07:35:55",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_015e603eea8c6903e50a978da2b86c2a83701a03.1920x1080.jpg"
-    },
-    {
-      "title": "TVアニメ『xxxHOLiC』第1期・第2期の無料一挙放送がABEMAにて実施決定。アヤカシが見える少年・四月一日君尋と不思議な店の女主人・壱原侑子が織りなす奇々怪々な物語",
-      "url": "https://news.denfaminicogamer.jp/news/2612092f",
-      "source": "電ファミニコゲーマー",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-09T08:15:16",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/sub1-25.jpg"
-    },
-    {
-      "title": "映画『プロジェクト・ヘイル・メアリー』制作資料が無料で見られる特設サイトが公開。コンセプトアートや撮影の裏側を知ることができる",
-      "url": "https://news.denfaminicogamer.jp/news/2612092g",
-      "source": "電ファミニコゲーマー",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-09T08:09:08",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/imgi_7_HB6W-yJbUAAMZNb.jpeg"
-    },
-    {
-      "title": "1979年にタイトーから発売されたアクションゲーム『スペースチェイサー』が「アケアカ」「アケアカ2」で復刻。燃料を消費して加速し、追ってくるミサイルを振り切る",
-      "url": "https://news.denfaminicogamer.jp/news/2612092c",
-      "source": "電ファミニコゲーマー",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-09T08:00:11",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/SS03-2.png"
-    },
-    {
-      "title": "【圧倒的に好評】“監禁された少女”が母親を説得して脱出を目指すゲーム『Am I Nima』日本語対応が決定。9言語ローカライズを2027年に実施へ",
-      "url": "https://news.denfaminicogamer.jp/news/2612092i",
-      "source": "電ファミニコゲーマー",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-09T07:51:32",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/PhotoshopExtension_Image_1-3.png"
-    },
-    {
-      "title": "GitHub公開リポジトリのセキュリティ設定をまとめてチェック＆有効化。無料・オープンソースのCLI拡張「gh secure」、GitHub公式がブログで紹介",
-      "url": "https://gamemakers.jp/article/2026_12_09_153416/",
-      "source": "ゲームメーカーズ",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-09T08:03:18",
-      "image": null
-    },
-    {
-      "title": "Metaの軽量AIモデル「Muse Ember 1.1」が提供開始。ビジュアルや3Dのコード生成が強化され、入力・出力の単価は30%引き下げ",
-      "url": "https://gamemakers.jp/article/2026_12_09_153407/",
-      "source": "ゲームメーカーズ",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-09T07:22:21",
-      "image": null
-    },
-    {
-      "title": "2Dキャラと3Dキャラを同じカットシーンでなじませるには？『呪術廻戦 ファンパレ』で導入した描画テクニックをサムザップがブログで紹介",
-      "url": "https://gamemakers.jp/article/2026_12_09_153391/",
-      "source": "ゲームメーカーズ",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-09T06:21:18",
-      "image": null
-    },
-    {
-      "title": "2026年の世界ゲーム市場は2,169億ドル、PCが2016年以来初めてコンソールを上回る。Newzooが予測",
-      "url": "https://gamemakers.jp/article/2026_12_09_153325/",
-      "source": "ゲームメーカーズ",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-09T02:42:56",
-      "image": null
-    },
-    {
-      "title": "著作権があるのに続編を作れない!? パブリッシング契約前に必ず確認するべきポイントを弁護士が解説【IDC2026】",
-      "url": "https://gamemakers.jp/article/2026_12_09_153327/",
-      "source": "ゲームメーカーズ",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-08T21:58:04",
-      "image": null
-    },
-    {
-      "title": "協力マルチ対応・古代ローマ都市建設シム『インペリアム ローマ II』発表。市民の暮らしを支えつつ、貴族の“ご機嫌取り”も欠かせない総督稼業",
-      "url": "https://automaton-media.com/articles/newsjp/20261209-483668/",
-      "source": "Automaton",
-      "category": "other",
-      "importance": "high",
-      "published": "2026-12-09T08:00:15",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483668-header.jpg"
-    },
-    {
-      "title": "競馬シム『ウイニングポスト ドリームス』発表、来年3月25日発売へ。馬主モードに加え「ジョッキーモード」新登場、自ら名馬の手綱を握れる",
-      "url": "https://automaton-media.com/articles/newsjp/20261208-483503/",
-      "source": "Automaton",
-      "category": "other",
-      "importance": "high",
-      "published": "2026-12-08T12:01:21",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261208-483503-header2.jpeg"
-    },
-    {
-      "title": "『GTA6』の強盗、進化しすぎてもはや“奇行”が流行る。「死んだ鹿投棄強盗」「警察召喚ギャングバトル」など、ひねくれ知能犯",
-      "url": "https://automaton-media.com/articles/newsjp/20261209-483642/",
-      "source": "Automaton",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-09T07:34:54",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483642-header.jpg"
-    },
-    {
-      "title": "約6年続く「Steamは独占禁止法違反」とする集団訴訟、来年いよいよ陪審裁判へ。30%の“ストア税”などを巡る争い、ついに決着か",
-      "url": "https://automaton-media.com/articles/newsjp/20261209-483657/",
-      "source": "Automaton",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-09T07:12:26",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483657-header.jpeg"
-    },
-    {
-      "title": "Steamのケモノが島まるごとお掃除ゲーム『Muri: Wildwoods』、“好評率100％”の大人気スタート。生き物たちも洗ってなでなで、癒しのエコパワーウォッシュ",
-      "url": "https://automaton-media.com/articles/newsjp/20261209-483644/",
-      "source": "Automaton",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-09T04:26:45",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261209-483644-header.jpg"
-    },
-    {
-      "title": "古代ローマが舞台の都市建設シミュレーション「インペリアム ローマ II」，2027年内に発売決定。あらゆる場面で総督としての手腕が試される",
-      "url": "https://www.4gamer.net/games/065/G106546/20261209021/",
+      "title": "「Warframe」の大型アップデート「Warframe: Tau」，本日配信開始。犯罪組織が暗躍する都市に潜入",
+      "url": "https://www.4gamer.net/games/172/G017216/20261210045/",
       "source": "4Gamer.net",
       "category": "other",
       "importance": "high",
-      "published": "2026-12-09T08:00:00",
-      "image": "https://www.4gamer.net/games/065/G106546/20261209021/SS/008.jpg"
+      "published": "2026-12-10T11:48:33",
+      "image": "https://www.4gamer.net/games/172/G017216/20261210045/SS/005.jpg"
     },
     {
-      "title": "PS5の周辺機器からPlayStationへの新たな入り口へ。ユーザーとともに進化した「PlayStation Portal」の歩みと展望を開発者に聞く［インタビュー］",
-      "url": "https://www.4gamer.net/games/990/G999027/20261208050/",
+      "title": "女性が中心になって開発しているゲームを紹介するオンライン配信番組で，助成金プログラムの設立を発表",
+      "url": "https://www.4gamer.net/games/999/G999905/20261210038/",
       "source": "4Gamer.net",
       "category": "other",
       "importance": "high",
-      "published": "2026-12-09T06:00:00",
-      "image": "https://www.4gamer.net/games/990/G999027/20261208050/SS/009.jpg"
+      "published": "2026-12-10T10:04:31",
+      "image": "https://www.4gamer.net/games/999/G999905/20261210038/SS/001.png"
     },
     {
-      "title": "「圧倒的に好評」のサイコロジカルホラーADV「Am I Nima」，日本語を含む9言語へのローカライズを発表，2027年内に実施予定",
-      "url": "https://www.4gamer.net/games/006/G100644/20261209017/",
+      "title": "NVIDIAが新技術「Frame Warp」を組み込んだ遅延低減技術「Reflex 2」を発表。PC版「THE FINALS」の遅延を最大74％削減",
+      "url": "https://www.4gamer.net/games/869/G086964/20261210017/",
       "source": "4Gamer.net",
       "category": "other",
       "importance": "high",
-      "published": "2026-12-09T05:35:06",
-      "image": "https://www.4gamer.net/games/006/G100644/20261209017/SS/002.jpg"
+      "published": "2026-12-10T10:00:00",
+      "image": "https://www.4gamer.net/games/869/G086964/20261210017/SS/002.jpg"
     },
     {
-      "title": "容疑者の脳内を心象風景画像として読み解き，真相に迫る「ICONOLOGY」，公式サイトとキャスト発表ムービーを公開",
-      "url": "https://www.4gamer.net/games/046/G104623/20261209011/",
+      "title": "PC版「メダロット クラシックス プラス」，発売日が12月15日に決定。ナンバリング5作品を含む合計8作品を1本で楽しめる",
+      "url": "https://www.4gamer.net/games/056/G105685/20261210049/",
       "source": "4Gamer.net",
       "category": "other",
-      "importance": "high",
-      "published": "2026-12-09T04:10:49",
-      "image": "https://www.4gamer.net/games/046/G104623/20261209011/SS/008.jpg"
+      "importance": "normal",
+      "published": "2026-12-10T11:50:05",
+      "image": "https://www.4gamer.net/games/056/G105685/20261210049/SS/001.jpg"
     },
     {
-      "title": "「Garry's Mod」の後継作「s&box」，独自開発のレンダラーを導入する大型アップデートを実施。12月16日には基本プレイ無料化へ",
-      "url": "https://www.4gamer.net/games/062/G106239/20261209005/",
+      "title": "女子高生のギャル幽霊からの猛アプローチをかわし，7日間の同棲生活を乗り切れ。「Seven Nights Ghost 2」，本日発売",
+      "url": "https://www.4gamer.net/games/986/G098637/20261210047/",
       "source": "4Gamer.net",
       "category": "other",
+      "importance": "normal",
+      "published": "2026-12-10T11:43:45",
+      "image": "https://www.4gamer.net/games/986/G098637/20261210047/SS/001.jpg"
+    },
+    {
+      "title": "高評価ADV『シュレディンガーズ・コール』の2026年を振り返りながら裏話を教えてもらった。読者人気高い“あの曲”は、トラック数たったの8らしい",
+      "url": "https://automaton-media.com/articles/interviewsjp/sc-20261210-483870/",
+      "source": "Automaton",
+      "category": "other",
       "importance": "high",
-      "published": "2026-12-09T03:05:52",
-      "image": "https://www.4gamer.net/games/062/G106239/20261209005/SS/001.jpg"
+      "published": "2026-12-10T09:01:12",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/sc-20261210-483870-header.jpg"
     },
     {
-      "title": "『セガガガ』のゾルゲ市蔵が生成AIを使い倒したゲームを制作！その真意とは？本人に訊く“AI時代の創作論”【インタビュー】",
-      "url": "https://www.gamebusiness.jp/article/2026/12/08/29052.html",
+      "title": "リアル系レースシム『アセットコルサ EVO』アプデで突如“同接10倍”に。サーキットを飛び出し、オープンワールド自由ドライブが解禁",
+      "url": "https://automaton-media.com/articles/newsjp/20261210-484038/",
+      "source": "Automaton",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-10T11:48:51",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261210-484038-header.jpg"
+    },
+    {
+      "title": "長期メンテ中の『グランブルーファンタジー（グラブル）』、“騎空団長オート総辞職”の危機は回避へ。14日間ログイン不能でも、クビにならないよう対応予定",
+      "url": "https://automaton-media.com/articles/newsjp/20261210-484021/",
+      "source": "Automaton",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-10T11:04:55",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261210-484021-header.jpg"
+    },
+    {
+      "title": "『デッドアカウント～二つの蒼い炎～』は原作ガン無視の“超ヘンテコチーム”で好き勝手楽しめる。原作に異常にこだわったからこそできる自由さ",
+      "url": "https://automaton-media.com/articles/reportjp/dead-account-20261210-483976/",
+      "source": "Automaton",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-10T10:00:44",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/dead-account-20261210-483976-header.jpg"
+    },
+    {
+      "title": "『ライデンファイターズ』シリーズ全部入り『RAIDEN FIGHTERS REMIX COLLECTION』Steam版12月24日配信へ。名作STGがリスタートなど便利機能搭載で蘇る",
+      "url": "https://automaton-media.com/articles/newsjp/20261210-483998/",
+      "source": "Automaton",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-10T09:40:03",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261210-483998-header.jpeg"
+    },
+    {
+      "title": "【最大4人】アライグマのギャングになってモノを盗んで壊しまくる協力ゲーム『Dumpster Gang』、発売から1週間足らずでSteamレビュー1000件超の「圧倒的に好評」に。害獣駆除の業者を出し抜こう",
+      "url": "https://news.denfaminicogamer.jp/news/2612102x",
+      "source": "電ファミニコゲーマー",
+      "category": "other",
+      "importance": "high",
+      "published": "2026-12-10T08:20:17",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_684072f18e4e70078c68371fb1364ac89f9bb5f8.1920x1080.jpg"
+    },
+    {
+      "title": "noteの「みんなが語ったゲームランキング2026」発表、総合1位は30周年の『ポケモン』、新作1位は『Pokémon Champions』。11月発売のリメイク版『時オカ』も1カ月足らずで3位に",
+      "url": "https://news.denfaminicogamer.jp/news/2612102q",
+      "source": "電ファミニコゲーマー",
+      "category": "other",
+      "importance": "high",
+      "published": "2026-12-10T07:17:07",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/main-19.png"
+    },
+    {
+      "title": "壊れかけロボットと対話するか、高圧電流を流して反応を楽しむかを選べるゲーム『BatteryNote』Nintendo Switch版が2027年2月4日に発売決定。余命わずかのロボットたちの余生をどうするかはプレイヤー次第",
+      "url": "https://news.denfaminicogamer.jp/news/2612102l",
+      "source": "電ファミニコゲーマー",
+      "category": "other",
+      "importance": "high",
+      "published": "2026-12-10T06:46:47",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/sub4-10.png"
+    },
+    {
+      "title": "『レイトン教授と蒸気の新世界』発売初日で全世界累計販売本数“50万本”を突破。QuizKnockが担当したシリーズ最多のナゾが、レイトン教授とルークを待ち受ける",
+      "url": "https://news.denfaminicogamer.jp/news/2612103h",
+      "source": "電ファミニコゲーマー",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-10T11:39:58",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/dd2f83da5161fb300580833c22a6ccb3.jpg"
+    },
+    {
+      "title": "TVアニメ『7人の眠り姫』主人公アレク役が熊谷俊輝さんに決定！“お目覚めver”ビジュアルが解禁、キャラ紹介PVを毎日公開へ",
+      "url": "https://news.denfaminicogamer.jp/news/2612102u",
+      "source": "電ファミニコゲーマー",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-10T10:00:29",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/f18facb051d9ac6543c2cfcda0c246a8.jpg"
+    },
+    {
+      "title": "CanvaがAIアシスタント「Cora」を発表、十数種類のエージェントを1つに統合しコストを90％以上削減―無料プランにも順次展開",
+      "url": "https://www.gamebusiness.jp/article/2026/12/10/29078.html",
       "source": "GameBusiness.jp",
       "category": "other",
       "importance": "high",
-      "published": "2026-12-08T10:30:03",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208246.png"
+      "published": "2026-12-09T22:00:03",
+      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208494.png"
     },
     {
-      "title": "『PUKEY GODDESS SHOT TRICK』発売翌日に販売50万本突破―Steam同時接続は最大10万人超え",
-      "url": "https://www.gamebusiness.jp/article/2026/12/09/29067.html",
+      "title": "PS5を持たずにPS Portalで遊ぶ人が1年で約7倍―SIEの担当者が語る新型の狙いとは【インタビュー】",
+      "url": "https://www.gamebusiness.jp/article/2026/12/09/29073.html",
+      "source": "GameBusiness.jp",
+      "category": "other",
+      "importance": "high",
+      "published": "2026-12-09T10:45:02",
+      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208438.jpg"
+    },
+    {
+      "title": "Steam版『SW バトルフロント』『BFV』などEAゲームの一部からDRM・Denuvo削除。EA買収の影響？と話題になるも、他のパブリッシャーにならっただけかも",
+      "url": "https://www.gamebusiness.jp/article/2026/12/10/29088.html",
       "source": "GameBusiness.jp",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-09T07:41:12",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208451.jpg"
+      "published": "2026-12-10T10:15:03",
+      "image": null
     },
     {
-      "title": "『ロリポップチェーンソー』実写映画を皮切りに日本発IPを世界へ、5社が新スタジオ設立で基本合意―最大1億米ドル規模の資金調達も",
-      "url": "https://www.gamebusiness.jp/article/2026/12/09/29066.html",
+      "title": "対象デッキの使用率が約13％に！『デュエプレ』の分析とバランス調整",
+      "url": "https://www.gamebusiness.jp/article/2026/12/10/29087.html",
       "source": "GameBusiness.jp",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-09T07:17:09",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208416.jpg"
+      "published": "2026-12-10T10:00:03",
+      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208564.jpg"
     },
     {
-      "title": "IGDA財団が設立20周年―奨学金やメンタリングで開発者を支えた20年、記念募金やSteamチャリティーセールも",
-      "url": "https://www.gamebusiness.jp/article/2026/12/09/29064.html",
+      "title": "ドパガキとは。Googleが2026年検索ランキング公開　ゲーム世界1位のGTA VI・3位Forza Horizon 6は国内トップ10圏外",
+      "url": "https://www.gamebusiness.jp/article/2026/12/10/29086.html",
       "source": "GameBusiness.jp",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-09T02:18:02",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208419.jpg"
+      "published": "2026-12-10T09:30:03",
+      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208554.png"
     },
     {
-      "title": "「消費者が買わなければサーバーにメモリを回せる」？AMD CTOの発言が海外で物議―CEOの「データセンター・ファースト」発言に続き",
-      "url": "https://www.gamebusiness.jp/article/2026/12/09/29063.html",
-      "source": "GameBusiness.jp",
+      "title": "「Gemini エージェント」が「Google Workspace」のアプリで提供開始。役割を決めてタスクを任せられるエージェント「minis」もプレビューで登場",
+      "url": "https://gamemakers.jp/article/2026_12_10_153562/",
+      "source": "ゲームメーカーズ",
+      "category": "other",
+      "importance": "high",
+      "published": "2026-12-10T07:30:59",
+      "image": "https://gamemakers.jp/cms/wp-content/uploads/2026/12/c5a87045a50c1276d534fcd5b1fe8a7d.jpg"
+    },
+    {
+      "title": "Google、画像生成AIモデル「Nano Banana 3」をリリース。画像を複数レイヤーに分解、物体や背景だけ差し替えられる",
+      "url": "https://gamemakers.jp/article/2026_12_10_153518/",
+      "source": "ゲームメーカーズ",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-08T23:30:03",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/208342.png"
+      "published": "2026-12-10T09:55:04",
+      "image": null
+    },
+    {
+      "title": "Steamで独自のセール特設ページを手軽に作成可能に。Valveへの事前申請が不要で、開催回数にも制限なし",
+      "url": "https://gamemakers.jp/article/2026_12_10_153576/",
+      "source": "ゲームメーカーズ",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-10T08:32:55",
+      "image": "https://gamemakers.jp/cms/wp-content/uploads/2026/12/80b773cdc53efc34dfd6f9b59b61dd73.jpg"
+    },
+    {
+      "title": "GPT、Claude、Geminiなどを扱えるオープンソースのAIエージェント「Hermes Agent」が正式リリース",
+      "url": "https://gamemakers.jp/article/2026_12_10_153546/",
+      "source": "ゲームメーカーズ",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-10T06:03:25",
+      "image": "https://gamemakers.jp/cms/wp-content/uploads/2026/12/3d108a0d4494cc45db94da0316c20f96.png"
+    },
+    {
+      "title": "「Unity 6.7 LTS」正式リリース。ベイク不要の動的GI「Surface Cache GI」が実装、CoreCLRをPC向けに実験的サポート",
+      "url": "https://gamemakers.jp/article/2026_12_10_153528/",
+      "source": "ゲームメーカーズ",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-10T05:54:03",
+      "image": "https://gamemakers.jp/cms/wp-content/uploads/2026/12/975f37935c220d772c2aea987323ae43.jpg"
+    },
+    {
+      "title": "旭川市ICTパークのゲームを通じた挑戦 eスポーツからシリアスゲーム、人材育成へ - スペシャルコンテンツ",
+      "url": "https://cgworld.jp/special-feature/asahikawa-ictpark.html",
+      "source": "CGWORLD",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-10T08:15:00",
+      "image": "https://cgworld.jp/special-feature/assets_c/2026/11/asahikawa-thumb-1200x675-91543.jpg"
+    },
+    {
+      "title": "ラセングル求人企画【第3回／全6回】「最強のセルルック」を共に創る。キャラクターが映える背景と、空間づくりを支える技術 - スペシャルコンテンツ",
+      "url": "https://cgworld.jp/special-feature/202612-lasengle.html",
+      "source": "CGWORLD",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-10T02:45:00",
+      "image": "https://cgworld.jp/interview/images/202612-lasengle/202612-lasengle_2.jpg"
+    },
+    {
+      "title": "Alex Mueller氏、SIGGRAPH 2026講演動画公開　『007 First Light』を支えるリアルタイムボリュームレンダリング技術「Smolder」 - ニュース",
+      "url": "https://cgworld.jp/flashnews/01-202612-Mueller-Smolder.html",
+      "source": "CGWORLD",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-09T23:52:10",
+      "image": "https://cgworld.jp/flashnews/assets_c/2026/12/Mueller_Smolder-01-thumb-1920x1080-92251.jpg"
     },
     {
       "title": "第4回（後篇）：モーションアクターの現場での判断 〜アクターの考える良いデータとは？ - 連載",
@@ -246,76 +273,67 @@
       "image": "https://cgworld.jp/flashnews/assets_c/2026/12/SP_ZB_TextureDetails-01-thumb-1920x1080-92225.jpg"
     },
     {
-      "title": "タカショーグループ、無料3Dプランニングツール「EXVIZ® 3D」の提供を開始。建物と庭・外構を一体でデザイン - ニュース",
-      "url": "https://cgworld.jp/flashnews/02-2612-exviz3d.html",
-      "source": "CGWORLD",
+      "title": "『デューン 砂の惑星 PART3』 レビュー",
+      "url": "https://jp.ign.com/dune-part-three/84758/part3",
+      "source": "IGN Japan",
       "category": "other",
-      "importance": "normal",
-      "published": "2026-12-08T05:30:00",
-      "image": "https://cgworld.jp/flashnews/assets_c/2026/12/takashomain-thumb-1000x563-91648.jpg"
+      "importance": "high",
+      "published": "2026-12-10T02:26:04",
+      "image": "https://sm.ign.com/ign_jp/review/d/dune-part-/dune-part-3-review_44sj.jpg"
     },
     {
-      "title": "Blenderと3Dプリンターでグッズを生み出し、お祭りやデザフェスで完売に！ ― イラストレーター夫婦Zappyさん・つぴーさんのグッズづくり挑戦記　 - 特集",
-      "url": "https://cgworld.jp/article/3dprinter-tupikomono.html",
-      "source": "CGWORLD",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-08T03:00:00",
-      "image": "https://cgworld.jp/article/assets_c/2026/11/b1619a78518fc3f3cca90cd4829f40c0c7ee60a5-thumb-1200x805-91330.jpg"
-    },
-    {
-      "title": "第4回（中篇）：モーションアクターの現場での判断 知っておきたい事前情報と\"モーションキャプチャ芝居\" - 連載",
-      "url": "https://cgworld.jp/regular/motion-capture04b.html",
-      "source": "CGWORLD",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-08T01:00:00",
-      "image": "https://cgworld.jp/regular/assets_c/2026/11/motioncapture_4-2-thumb-1000x563-90599.png"
-    },
-    {
-      "title": "激論！「GTAVI」発売前でもノミネートはOK？理想のGOTYを考える：#512 しゃべりすぎGAMER",
-      "url": "https://jp.ign.com/shaberisugi-gamer/84747/gtaviokgoty512-gamer",
+      "title": "IGN USのGOTYはやはり「GTA6」！ 全11部門のうち8部門を国産タイトルが制す",
+      "url": "https://jp.ign.com/grand-theft-auto-vi/84757/ign-usgotygta-6-118",
       "source": "IGN Japan",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-08T11:01:35",
-      "image": "https://sm.ign.com/ign_jp/screenshot/default/podcast-logo-2025_3dxk.jpg"
+      "published": "2026-12-10T02:53:41",
+      "image": "https://sm.ign.com/ign_jp/screenshot/default/ign-awards-26-bestgame-blogroll-1796293666125_bdj6.jpg"
     },
     {
-      "title": "『グランド・セフト・オートVI』は大成功を収めたものの、ファンからは快適性の向上を求める声も",
-      "url": "https://jp.ign.com/grand-theft-auto-vi/84746/gta-6-is-a-big-success-but-some-fans-have-a-wishlist-of-quality-of-life-improvements",
+      "title": "「GTA6」チャプター2の当初の幕開けは、今とはまったく異なるものだった――ロックスターが明かす",
+      "url": "https://jp.ign.com/grand-theft-auto-vi/84760/gta62",
       "source": "IGN Japan",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-08T03:20:17",
-      "image": "https://sm.ign.com/ign_jp/news/g/gta-6-is-a/gta-6-is-a-big-success-but-some-fans-have-a-wishlist-of-qual_qg9s.jpg"
+      "published": "2026-12-10T02:40:48",
+      "image": "https://sm.ign.com/ign_jp/news/g/gta-6-chap/gta-6-chapter-2-originally-started-very-differently-rockstar_np3r.jpg"
     },
     {
-      "title": "『リワインディング・カデンス』バトル関連スクリーンショット",
-      "url": "https://jp.ign.com/games/84741/",
+      "title": "『GTA6』に隠された壮大な陰謀をめぐり、ファンが謎を解き明かそうとマップ中を駆け回っている",
+      "url": "https://jp.ign.com/grand-theft-auto-vi/84754/gta6",
       "source": "IGN Japan",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-08T01:21:23",
-      "image": "https://sm.ign.com/ign_jp/screenshot/default/image001_9maf.jpg"
+      "published": "2026-12-09T13:25:35",
+      "image": "https://sm.ign.com/ign_jp/news/g/gta-6-has-/gta-6-has-a-massive-conspiracy-that-is-sending-fans-all-over_z2s8.jpg"
     },
     {
-      "title": "Egor missed his wife, so he built her a Viking game with Unity Spark",
-      "url": "https://unity.com/blog/egor-viking-game-unity-spark",
+      "title": "フロム影響作だけどソウル系じゃない！『Queen's Domain』の魅力とは？：今週遊んだゲーム 12/2/2026",
+      "url": "https://jp.ign.com/bangumi/84753/queens-domain-1222026",
+      "source": "IGN Japan",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-09T11:03:24",
+      "image": "https://sm.ign.com/ign_jp/screenshot/default/queens_g6sb.jpg"
+    },
+    {
+      "title": "Reaching the goal: When is your game ready to publish?",
+      "url": "https://unity.com/blog/when-is-your-video-game-ready-to-publish",
       "source": "Unity Japan",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-08T00:00:00",
-      "image": "https://unity.com/unity-logo-2024.png"
+      "published": "2026-12-09T00:00:00",
+      "image": "https://cdn.sanity.io/images/fuvbjjlp/production/62c7c66a8230d1020c8fda3517ebfe04cf1c7509-1920x1080.png"
     },
     {
-      "title": "2D vs 3D? What each choice means when you build video games with AI",
-      "url": "https://unity.com/blog/2d-vs-3d-games",
+      "title": "How Hell Maiden uses Unity’s Timeline for roguelite levels",
+      "url": "https://unity.com/blog/hell-maiden-unity-timeline-level-design",
       "source": "Unity Japan",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-08T00:00:00",
-      "image": "https://unity.com/unity-logo-2024.png"
+      "published": "2026-12-09T00:00:00",
+      "image": "https://cdn.sanity.io/images/fuvbjjlp/production/ac1d830e886018ec376ed262b5666195ba07b6c4-2700x1519.png"
     }
   ]
 }
