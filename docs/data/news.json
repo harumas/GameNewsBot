@@ -1,51 +1,231 @@
 {
-  "generated_at": "2026-12-14T11:27:24.776905",
+  "generated_at": "2026-12-15T17:30:48.887925",
   "poem": "",
   "articles": [
     {
-      "title": "食材やキッチン用具でデッキを組み，コンボを決めて料理を作ろう。ローグライクデッキビルダー「Arcane Eats」，2027年3月3日に発売決定",
-      "url": "https://www.4gamer.net/games/918/G091850/20261214036/",
+      "title": "「圧倒的に好評」の砲撃支援シミュレーション「IRON NEST」，北アフリカを舞台にした新たな拡張コンテンツを発表。2027年3月に配信予定",
+      "url": "https://www.4gamer.net/games/017/G101791/20261215038/",
       "source": "4Gamer.net",
       "category": "other",
       "importance": "high",
-      "published": "2026-12-14T11:02:27",
-      "image": "https://www.4gamer.net/games/918/G091850/20261214036/SS/001.jpg"
+      "published": "2026-12-15T11:04:01",
+      "image": "https://www.4gamer.net/games/017/G101791/20261215038/SS/002.png"
     },
     {
-      "title": "「三國志」40周年とシブサワ・コウ45周年を記念したオーケストラコンサートをレポート。「三國志15」が鋭意開発中との発表も",
-      "url": "https://www.4gamer.net/games/067/G106722/20261214026/",
+      "title": "公式情報番組「日本一ソフトウェア UNTITLED//Lite」，12月17日20：00から配信。発表済み作品の続報や，アプデ＆DLC情報などが紹介される",
+      "url": "https://www.4gamer.net/games/999/G999905/20261212010/",
       "source": "4Gamer.net",
       "category": "other",
       "importance": "high",
-      "published": "2026-12-14T09:31:19",
-      "image": "https://www.4gamer.net/games/067/G106722/20261214026/SS/009.jpg"
+      "published": "2026-12-15T11:00:00",
+      "image": "https://www.4gamer.net/games/999/G999905/20261212010/SS/001.jpg"
     },
     {
-      "title": "「バニーガーデン」の緊急生放送を12月17日20：00に配信。花奈役の星谷美緒さん，英梨紗役の首藤志奈さんが出演し，新情報を発表",
-      "url": "https://www.4gamer.net/games/767/G076707/20261214019/",
+      "title": "「STRANGER THAN HEAVEN」，城田 優さんらキャスト陣のインタビュー映像第1弾を公開",
+      "url": "https://www.4gamer.net/games/865/G086590/20261215035/",
       "source": "4Gamer.net",
       "category": "other",
       "importance": "high",
-      "published": "2026-12-14T07:25:23",
-      "image": "https://www.4gamer.net/games/767/G076707/20261214019/SS/001.png"
+      "published": "2026-12-15T10:35:01",
+      "image": "https://www.4gamer.net/games/865/G086590/20261215035/SS/002.jpg"
     },
     {
-      "title": "ターン制RPG「桃源暗鬼 Crimson Inferno」，各プラットフォームで事前ダウンロードを開始",
-      "url": "https://www.4gamer.net/games/893/G089379/20261214037/",
+      "title": "「Vampire Survivors」，5周年を前にSteamワークショップに対応。「VA-11 Hall-A」のジルや「エルシャダイ」のイーノックたちが参戦！",
+      "url": "https://www.4gamer.net/games/618/G061824/20261216001/",
       "source": "4Gamer.net",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-14T11:11:28",
-      "image": "https://www.4gamer.net/games/893/G089379/20261214037/SS/001.jpg"
+      "published": "2026-12-15T16:22:12",
+      "image": "https://www.4gamer.net/games/618/G061824/20261216001/SS/001.jpg"
     },
     {
-      "title": "「アークナイツ：エンドフィールド」，Mac App Store版のリリースが決定",
-      "url": "https://www.4gamer.net/games/067/G106725/20261214035/",
+      "title": "「メトロイド ラヴェナス Direct 2027.1.7」，2027年1月7日23：00に配信予定。約15分にわたって2Dメトロイド最新作の情報をお届け",
+      "url": "https://www.4gamer.net/games/041/G104106/20261215046/",
       "source": "4Gamer.net",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-14T11:01:11",
-      "image": "https://www.4gamer.net/games/067/G106725/20261214035/SS/002.jpg"
+      "published": "2026-12-15T14:17:03",
+      "image": "https://www.4gamer.net/games/041/G104106/20261215046/SS/002.png"
+    },
+    {
+      "title": "Epic Gamesのマーケットプレイス「Fab」、12/29（火）までの期間限定で無料コンテンツを公開。雪の積もった針葉樹の森を作れる環境アセットなど3製品",
+      "url": "https://gamemakers.jp/article/2026_12_16_154145/",
+      "source": "ゲームメーカーズ",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-15T15:59:47",
+      "image": null
+    },
+    {
+      "title": "C++ベースの国産ゲームエンジン「OROCHI5」が一般公開スタート。個人・法人を問わず無償で商用利用できる",
+      "url": "https://gamemakers.jp/article/2026_12_15_154130/",
+      "source": "ゲームメーカーズ",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-15T11:39:19",
+      "image": "https://gamemakers.jp/cms/wp-content/uploads/2026/12/df7731c458c99e647aa638832112333e.jpg"
+    },
+    {
+      "title": "国内外のゲーム産業の動向をまとめた『CESAゲーム産業レポート2026』発売。ブラジル・メキシコの独自調査を174ページ収録したほか、「AI技術とゲーム開発」特集も掲載",
+      "url": "https://gamemakers.jp/article/2026_12_15_154085/",
+      "source": "ゲームメーカーズ",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-15T06:43:35",
+      "image": null
+    },
+    {
+      "title": "『RPGツクールMV』『RPGツクールMZ』製のゲームをブラウザで公開・プレイできる。Gotcha Gotcha Games、ゲーム投稿サービス「ゲームメグリン」をリリース",
+      "url": "https://gamemakers.jp/article/2026_12_15_154074/",
+      "source": "ゲームメーカーズ",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-15T05:58:52",
+      "image": "https://gamemakers.jp/cms/wp-content/uploads/2026/12/2028fe44e269577f5f6bf5141c047760.jpg"
+    },
+    {
+      "title": "賞金総額10億円の「SQUARE ENIX GAME CONTEST 2026」作品募集がスタート。応募締切は3/15（月）、AI活用はクリエイティブのサポート目的に限り可能",
+      "url": "https://gamemakers.jp/article/2026_12_15_154049/",
+      "source": "ゲームメーカーズ",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-15T04:18:36",
+      "image": null
+    },
+    {
+      "title": "任天堂の最新情報が届く「Nintendo Today!」アップデートが12月17日に配信決定。関連するコンテンツやゲームタイトルの情報が届く「フォローボタン」が追加",
+      "url": "https://news.denfaminicogamer.jp/news/2612153n",
+      "source": "電ファミニコゲーマー",
+      "category": "other",
+      "importance": "high",
+      "published": "2026-12-15T13:58:14",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/image.png"
+    },
+    {
+      "title": "【12/16限定】『衛宮さんちの今日のごはん』『ご注文はうさぎですか？』『ゆるキャン△』がKindleで50%ポイント還元セール中",
+      "url": "https://news.denfaminicogamer.jp/news/2612153q",
+      "source": "電ファミニコゲーマー",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-15T15:38:36",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/61AVRGY-PiL-2.jpg"
+    },
+    {
+      "title": "『ヴァンサバ』が『テラリア』とまさかのコラボ！2027年2月より、おなじみの街の住人たちなど新サバイバーが“30体以上”も追加",
+      "url": "https://news.denfaminicogamer.jp/news/2612153p",
+      "source": "電ファミニコゲーマー",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-15T15:08:51",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/fc5912b9cdef8d499182435e8d8378d3.png"
+    },
+    {
+      "title": "綺麗なビーチで“砂の城”を作る癒し系ゲーム『サンドキャッスル』がSteamにて2026年12月16日正式リリース。丹精込めた城が波にさらわれていくのも趣深い",
+      "url": "https://news.denfaminicogamer.jp/news/261216y",
+      "source": "電ファミニコゲーマー",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-15T15:00:51",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Screenshot_01.png"
+    },
+    {
+      "title": "【90％オフ】車の修理をこなす“圧倒的に好評”シミュレーションゲーム『Car Mechanic Simulator 2021』を「280円」で買えるセールがSteamにて開催中",
+      "url": "https://news.denfaminicogamer.jp/news/2612153m",
+      "source": "電ファミニコゲーマー",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-15T14:21:52",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/PhotoshopExtension_Image_1-7.png"
+    },
+    {
+      "title": "中二病の少年少女と向き合うゲーム『さとり中二病相談室』に、やさしく心をえぐられる。“右手がうずく”のを、黒歴史にしちゃいけない理由",
+      "url": "https://automaton-media.com/articles/columnjp/20261215-485023/",
+      "source": "Automaton",
+      "category": "other",
+      "importance": "high",
+      "published": "2026-12-15T03:00:08",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261215-485023-header.jpg"
+    },
+    {
+      "title": "『Vampire Survivors』新DLC「Final Update」発表、なんと『テラリア』とのコラボに。“最後のアプデ”が信用できないゲーム同士の夢の共演",
+      "url": "https://automaton-media.com/articles/newsjp/20261216-485165/",
+      "source": "Automaton",
+      "category": "other",
+      "importance": "high",
+      "published": "2026-12-15T15:23:53",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261216-485165-header.jpeg"
+    },
+    {
+      "title": "殴り合い書道アクション『SUMIGIRI -墨斬-』発表。“筆”で斬り、書いた文字で技を放つハイスピード文系バトル",
+      "url": "https://automaton-media.com/articles/newsjp/20261215-485061/",
+      "source": "Automaton",
+      "category": "other",
+      "importance": "high",
+      "published": "2026-12-15T05:28:01",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261215-485061-001.jpg"
+    },
+    {
+      "title": "マルチ対応“全部右手”ローグライクレース『Half Grip』来年1月14日に早期アクセス配信へ。銃も撃つしタバコもビールも嗜む、ハンドルから手離しすぎ",
+      "url": "https://automaton-media.com/articles/newsjp/20261215-485145/",
+      "source": "Automaton",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-15T14:00:01",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261215-485145-header.jpeg"
+    },
+    {
+      "title": "ロバート山本博さんの『ファイアーエムブレム 万紫千紅』実況プレイ、第2部クリアしたけど“チーム壊滅してる”と騒然。生存者ひとり",
+      "url": "https://automaton-media.com/articles/newsjp/20261215-485151/",
+      "source": "Automaton",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-15T12:18:01",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261215-485151-header.jpg"
+    },
+    {
+      "title": "『GTA6』級のゲームもAIなら短期間に制作できるとの見方をEpicのCOOが示す。「ロックスターの開発陣に失礼」などユーザーから批判集まる",
+      "url": "https://www.gamebusiness.jp/article/2026/12/15/29156.html",
+      "source": "GameBusiness.jp",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-15T11:15:03",
+      "image": "https://www.gamebusiness.jp/imgs/ogp_f/209349.jpg"
+    },
+    {
+      "title": "「The Game Awards 2026」の視聴者数はピーク時に577万人を記録―5年連続で同時視聴者数の記録を更新",
+      "url": "https://www.gamebusiness.jp/article/2026/12/15/29155.html",
+      "source": "GameBusiness.jp",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-15T10:45:03",
+      "image": "https://www.gamebusiness.jp/imgs/ogp_f/209341.jpg"
+    },
+    {
+      "title": "任天堂、eショップの“パクリ・粗製乱造ゲーム”締め出しへ新ガイドラインか。審査を通った配信中の作品も対象、アカウント停止なら全作品削除も",
+      "url": "https://www.gamebusiness.jp/article/2026/12/15/29154.html",
+      "source": "GameBusiness.jp",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-15T09:30:04",
+      "image": "https://www.gamebusiness.jp/imgs/ogp_f/209296.png"
+    },
+    {
+      "title": "PS6の画質はAIが決める？ソニー、レイトレのちらつきを消すAIと「映画級ライティング」AIの特許出願が公開",
+      "url": "https://www.gamebusiness.jp/article/2026/12/15/29153.html",
+      "source": "GameBusiness.jp",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-15T07:52:13",
+      "image": "https://www.gamebusiness.jp/imgs/ogp_f/209311.png"
+    },
+    {
+      "title": "中東展開を目指す日本のゲーム会社を支援―SHIFT Arabiaと伊UNGUESSが協業、湾岸の実プレイヤーで検証",
+      "url": "https://www.gamebusiness.jp/article/2026/12/15/29152.html",
+      "source": "GameBusiness.jp",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-15T06:50:01",
+      "image": "https://www.gamebusiness.jp/imgs/ogp_f/209322.png"
     },
     {
       "title": "IGN JAPANもGOTYは「GTA6」なのか？「IGN JAPAN ゲームオブザイヤー2026」ノミネート作品を発表！",
@@ -57,166 +237,67 @@
       "image": "https://sm.ign.com/ign_jp/screenshot/default/1_jvqd.png"
     },
     {
-      "title": "2026年GOTY インディースピリッツ賞",
-      "url": "https://jp.ign.com/goty2026/84804/2026goty",
+      "title": "ゲームに映画スターや芸能人って必要？：#513 しゃべりすぎGAMER",
+      "url": "https://jp.ign.com/gamer-1/84818/513-gamer",
+      "source": "IGN Japan",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-15T11:00:34",
+      "image": "https://sm.ign.com/ign_jp/screenshot/default/513_fujg.png"
+    },
+    {
+      "title": "レグザの43V型4K液晶テレビ「43E770S」がAmazonにて28%オフでタイムセール中",
+      "url": "https://jp.ign.com/gaming-device/84806/43v4k43e770samazon28",
+      "source": "IGN Japan",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-15T09:23:16",
+      "image": "https://sm.ign.com/ign_jp/screenshot/default/1_1p45.png"
+    },
+    {
+      "title": "『ファイナルファンタジーVII リベレーション』のPC版動作環境が公開 容量はGTA6を上回る250GB",
+      "url": "https://jp.ign.com/final-fantasy-vii-remake-part-3/84816/vii-pc-gta6250gb",
+      "source": "IGN Japan",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-15T05:53:41",
+      "image": "https://sm.ign.com/ign_jp/news/a/at-250gb-f/at-250gb-final-fantasy-7-revelation-is-bigger-than-gta-6-pc_szs4.jpg"
+    },
+    {
+      "title": "「2026年のゲーム TOP 10」ノミネート作品",
+      "url": "https://jp.ign.com/goty2026/84787/2026-top-10",
       "source": "IGN Japan",
       "category": "other",
       "importance": "normal",
       "published": "2026-12-14T11:05:31",
-      "image": "https://sm.ign.com/ign_jp/screenshot/default/images-46_nzyd.jpg"
+      "image": "https://sm.ign.com/ign_jp/screenshot/default/00-fpyu1280_9bha.png"
     },
     {
-      "title": "2026年GOTY ファミリーゲーム賞",
-      "url": "https://jp.ign.com/goty2026/84803/2026goty",
-      "source": "IGN Japan",
+      "title": "第7回：人型キャラクターのセットアップをしよう - 連載",
+      "url": "https://cgworld.jp/regular/202612-est3-07.html",
+      "source": "CGWORLD",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-14T11:05:31",
-      "image": "https://sm.ign.com/ign_jp/screenshot/default/204579-0_dvw1.jpg"
+      "published": "2026-12-15T01:22:00",
+      "image": "https://cgworld.jp/regular/assets_c/2026/11/est3_7-thumb-1000x563-91488.jpg"
     },
     {
-      "title": "2026年GOTY サウンドトラック賞",
-      "url": "https://jp.ign.com/goty2026/84798/2026goty",
-      "source": "IGN Japan",
+      "title": "BABYMETAL、フォートナイト内で無料インゲームコンサート「METAL NITE」を12/19（土）開催！ UEFNで開発した専用マップで世界中から参加可能 - ニュース",
+      "url": "https://cgworld.jp/flashnews/02-2612-metalnite.html",
+      "source": "CGWORLD",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-14T11:05:31",
-      "image": "https://sm.ign.com/ign_jp/screenshot/default/03-8a48b1e2f85ab83d2cbb-scaled_6f47.jpg"
+      "published": "2026-12-15T00:35:17",
+      "image": "https://cgworld.jp/flashnews/assets_c/2026/12/2612_babymetal_main-thumb-1000x563-92409.jpg"
     },
     {
-      "title": "2026年GOTY ワールドビルディング賞",
-      "url": "https://jp.ign.com/goty2026/84795/2026goty",
-      "source": "IGN Japan",
+      "title": "Bambu Lab、3Dスキャナ「Bambu Lab S1」発売　4種のスキャンモードで最小0.05mmの点間隔を実現、専用ソフトに高度な編集ツール8種を搭載 - ニュース",
+      "url": "https://cgworld.jp/flashnews/01-202612-BambuLabS1.html",
+      "source": "CGWORLD",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-14T11:05:31",
-      "image": "https://sm.ign.com/ign_jp/screenshot/default/204603-0_v2n4.jpg"
-    },
-    {
-      "title": "『アーマード・コア6』で「新作が発表されるまで毎日バルテウスを倒し続けた」プレイヤー、799日目でようやく解放。出なかったらどうなってた",
-      "url": "https://automaton-media.com/articles/newsjp/20261214-484818/",
-      "source": "Automaton",
-      "category": "other",
-      "importance": "high",
-      "published": "2026-12-14T02:00:35",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261214-484818-header.jpg"
-    },
-    {
-      "title": "Steamマルチ「おでこのカード当て」ゲーム『Stuck On Me』ブームの兆し。当てるカードは自作可能な最大8人推理合戦、配信者に“発掘”されて大バズり",
-      "url": "https://automaton-media.com/articles/newsjp/20261214-484938/",
-      "source": "Automaton",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-14T10:55:08",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261214-484938-header.jpg"
-    },
-    {
-      "title": "『ホロウナイト シルクソング』無料DLCがすこぶる人気、直近の好評率「97％」に。“世界的話題作”はさらなる高みへ",
-      "url": "https://automaton-media.com/articles/newsjp/20261214-484930/",
-      "source": "Automaton",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-14T09:53:44",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261214-484930-header.jpg"
-    },
-    {
-      "title": "人気ゲーム『It Takes Two』続編が「It Takes Two 2じゃない」理由は、商標問題かも。大手ゲーム会社「Take-Two」が商標登録に“待った”、5年以上つづく因縁",
-      "url": "https://automaton-media.com/articles/newsjp/20261214-484921/",
-      "source": "Automaton",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-14T09:02:25",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261214-484921-header.jpg"
-    },
-    {
-      "title": "『バイオショック』第1作、Steamで今になって人気絶頂。“シリーズ復活の狼煙”に、人が殺到",
-      "url": "https://automaton-media.com/articles/newsjp/20261214-484911/",
-      "source": "Automaton",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-14T08:34:43",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261214-484911-header.jpg"
-    },
-    {
-      "title": "『バイオハザード』サウンド制作の舞台裏を大特集。月刊誌『サウンド＆レコーディング・マガジン』2月号、12/24（木）に発売",
-      "url": "https://gamemakers.jp/article/2026_12_14_153894/",
-      "source": "ゲームメーカーズ",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-14T10:49:58",
-      "image": null
-    },
-    {
-      "title": "OpenAI、新フラッグシップモデル「GPT-6.3 Astra」リリース。音声と動画を直接理解できるようになり、Codexではより長時間の作業が可能に",
-      "url": "https://gamemakers.jp/article/2026_12_14_153792/",
-      "source": "ゲームメーカーズ",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-14T06:23:42",
-      "image": "https://gamemakers.jp/cms/wp-content/uploads/2026/12/54504fae222d16d442e957b1928a1158.jpg"
-    },
-    {
-      "title": "NVIDIAのレイテンシー削減技術「Reflex 2」、SDKが近日公開予定。『THE FINALS』採用事例ではレイテンシーが最大74%削減",
-      "url": "https://gamemakers.jp/article/2026_12_14_153798/",
-      "source": "ゲームメーカーズ",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-14T04:26:56",
-      "image": null
-    },
-    {
-      "title": "SCUMMにインスパイアされたポイント&クリック型ADV制作エンジン「TyCAPGE」が公開。GPL-3.0ライセンスのもと、商用利用も可能",
-      "url": "https://gamemakers.jp/article/2026_12_13_153695/",
-      "source": "ゲームメーカーズ",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-13T03:00:20",
-      "image": null
-    },
-    {
-      "title": "「失敗しても楽しい」ゲームがウケる時代―インディーゲーム市場に参入したタカラトミー「ENJOYN GAMES」は何を見ているのか【インタビュー】",
-      "url": "https://www.gamebusiness.jp/article/2026/12/14/29131.html",
-      "source": "GameBusiness.jp",
-      "category": "other",
-      "importance": "high",
-      "published": "2026-12-14T09:00:04",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/209117.jpg"
-    },
-    {
-      "title": "東映アニメーション、ベトナム・ホーチミンに製作子会社「TAVNM」を設立。日・比・越の連携でグローバル制作体制の確立目指す",
-      "url": "https://www.gamebusiness.jp/article/2026/12/14/29136.html",
-      "source": "GameBusiness.jp",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-14T10:45:02",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/209214.jpg"
-    },
-    {
-      "title": "「Godot」は日本でどう広がった？ 翻訳者、開発者、企業がつないだ12年―アジア初「GodotCon Tokyo 2026」",
-      "url": "https://www.gamebusiness.jp/article/2026/12/14/29135.html",
-      "source": "GameBusiness.jp",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-14T10:00:03",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/209152.jpg"
-    },
-    {
-      "title": "宇宙MMORPG『EVE Online』情報流出で「スパイ活動」の正体バレをコミュニティが懸念―現実さながらの壮大さで知られる同作、流出もただ事じゃない",
-      "url": "https://www.gamebusiness.jp/article/2026/12/14/29134.html",
-      "source": "GameBusiness.jp",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-14T09:30:03",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/209188.jpg"
-    },
-    {
-      "title": "国内「GiGO」は好調も北米が足かせ、GENDAが利益予想を2割下方修正し純利益は「未定」に",
-      "url": "https://www.gamebusiness.jp/article/2026/12/14/29133.html",
-      "source": "GameBusiness.jp",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-14T09:15:26",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/209206.png"
+      "published": "2026-12-15T00:06:27",
+      "image": "https://cgworld.jp/flashnews/assets_c/2026/12/BambuLabS1-01-thumb-1920x1080-92397.jpg"
     },
     {
       "title": "全国CG講師求人情報まとめ。授業内容、使用ツール、ギャランティを一挙紹介 【2026年12月更新、21校掲載中】 - スペシャルコンテンツ",
@@ -237,67 +318,31 @@
       "image": "https://cgworld.jp/flashnews/assets_c/2026/12/761c1629403629f4cedfc71cd2b0c4a5-thumb-1000x563-92395.jpg"
     },
     {
-      "title": "マウスコンピューター、12/10（木）にLive2D公認のクリエイター向けPCを発売。3グレード、計4モデルを展開 - ニュース",
-      "url": "https://cgworld.jp/flashnews/1210live2dpc34.html",
-      "source": "CGWORLD",
+      "title": "2026's brightest stars: Spotlight on our best Industry customer stories",
+      "url": "https://unity.com/blog/best-of-2026-industry-customer-stories",
+      "source": "Unity Japan",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-14T01:47:15",
-      "image": "https://cgworld.jp/flashnews/assets_c/2026/12/1ed96c9c539b3590529a98b15bcc619191a9c9d9-thumb-1000x563-92246.jpg"
+      "published": "2026-12-15T00:00:00",
+      "image": "https://cdn.sanity.io/images/fuvbjjlp/production/783420d2007cde713d8beec52f88f756edaffb89-1920x1080.png"
     },
     {
-      "title": "Epic Games、X記事「Building Mont-Saint-Michel with Astra inside Unreal Engine」公開　AIを活用したPCGツール開発と環境制作の実践 - ニュース",
-      "url": "https://cgworld.jp/flashnews/01-202612-UE-GPT6.html",
-      "source": "CGWORLD",
+      "title": "Stefanie put her Italian-American family in a video game with Unity Spark",
+      "url": "https://unity.com/blog/stefanie-family-game-unity-spark",
+      "source": "Unity Japan",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-13T22:49:26",
-      "image": "https://cgworld.jp/flashnews/assets_c/2026/12/UE_GPT6-01-thumb-1920x1081-92383.jpg"
+      "published": "2026-12-14T00:00:00",
+      "image": "https://unity.com/unity-logo-2024.png"
     },
     {
-      "title": "最大16人で月をお掃除するゲーム『Moon Sweepers』大型アップデートが12月17日に配信、ティザー映像も公開。発売1週間で60万人がプレイした歯ブラシ1本から始まる月面清掃シミュレーション",
-      "url": "https://news.denfaminicogamer.jp/news/261214j",
-      "source": "電ファミニコゲーマー",
-      "category": "other",
-      "importance": "high",
-      "published": "2026-12-14T04:03:10",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_e6a6a9f0cbc3e69d7e29091bc7dae19ba4727076.1920x1080.jpg"
-    },
-    {
-      "title": "「FGO カルデア学園 ウィンターキャンプ」栃木会場レポート。冬イベの風物詩“スノーマン”を相手陣地へ押し付け合う、マスター同士の対抗戦が楽しすぎた",
-      "url": "https://news.denfaminicogamer.jp/kikakuthetower/261214s",
-      "source": "電ファミニコゲーマー",
+      "title": "Find your video game idea in 10 questions",
+      "url": "https://unity.com/blog/game-idea-generator",
+      "source": "Unity Japan",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-14T09:00:58",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/image_001-8.jpg"
-    },
-    {
-      "title": "ジェイソン・ステイサム主演映画『ビーキーパー2』日本語吹替での上映が決定！前作に引き続き⼭路和弘さんのステイサムを味わえる",
-      "url": "https://news.denfaminicogamer.jp/news/2612142b",
-      "source": "電ファミニコゲーマー",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-14T09:00:38",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/b6a903a552215f47364d805f8b1588c2.jpg"
-    },
-    {
-      "title": "【無料】『美味しんぼ』公式YouTubeにて「鮎回」が無料公開中！なんちゅうものを配信してくれたんや……なんちゅうもんを……",
-      "url": "https://news.denfaminicogamer.jp/news/261214p",
-      "source": "電ファミニコゲーマー",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-14T07:51:37",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/maxresdefault-10.jpg"
-    },
-    {
-      "title": "お酒の悪魔「ファム・スール」のねんどろいどとぬいぐるみが発売へ、『PUKEY GODDESS SHOT TRICK』より。ヤンデレ悪魔との呑みサバイバルに挑む“200万本”突破の話題作",
-      "url": "https://news.denfaminicogamer.jp/news/261214t",
-      "source": "電ファミニコゲーマー",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-14T07:27:29",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HZd9OGIWsAAgirI.jpg"
+      "published": "2026-12-14T00:00:00",
+      "image": "https://unity.com/unity-logo-2024.png"
     }
   ]
 }
