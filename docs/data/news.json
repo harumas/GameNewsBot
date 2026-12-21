@@ -1,87 +1,60 @@
 {
-  "generated_at": "2026-12-20T02:45:13.629782",
+  "generated_at": "2026-12-21T03:00:27.271075",
   "poem": "",
   "articles": [
     {
-      "title": "スペイン・カタルーニャ州のゲームスタジオ、50％が「日本語にも対応する」と回答。州政府と業界団体「DEV」が調査",
-      "url": "https://gamemakers.jp/article/2026_12_20_154386/",
-      "source": "ゲームメーカーズ",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-20T01:58:15",
-      "image": null
-    },
-    {
-      "title": "ChatGPTの新機能「Skydive」、Windows版デスクトップアプリでも提供開始。日本時間1/3（日）午前3時まで、Plus・Business Standardのプランでも週1時間無料",
-      "url": "https://gamemakers.jp/article/2026_12_19_154627/",
-      "source": "ゲームメーカーズ",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-19T06:30:39",
-      "image": null
-    },
-    {
-      "title": "「UEFN」に“Verse予測”が実装。サーバー応答を待たずクライアント側で即実行が可能に。今週のゲーム開発関連ツールまとめ",
-      "url": "https://gamemakers.jp/article/2026_12_19_154535/",
-      "source": "ゲームメーカーズ",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-19T01:53:09",
-      "image": null
-    },
-    {
-      "title": "Unreal Engine 5学習者向け映像作品コンテスト「UE5ぷちコン 映像編 8th」エントリー開始。テーマは「雨」",
-      "url": "https://gamemakers.jp/article/2026_12_18_154341/",
-      "source": "ゲームメーカーズ",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-18T03:16:31",
-      "image": null
-    },
-    {
-      "title": "マンガ『封神演義』の新作ゲーム『封神演義 逆命承天』キャストが発表。「四不象（CV.櫻井孝宏）」「楊戩（CV.中村悠一）」らが登場",
-      "url": "https://news.denfaminicogamer.jp/news/2612192h",
-      "source": "電ファミニコゲーマー",
+      "title": "『白銀の城』で描かれる「最新技術タイツ」はキャラごとにそれぞれ違うらしい、状況によって変化するらしい。しわタイツ、濡れタイツ、褪せタイツ、光タイツ",
+      "url": "https://automaton-media.com/articles/interviewsjp/20261220-486096/",
+      "source": "Automaton",
       "category": "other",
       "importance": "high",
-      "published": "2026-12-19T14:09:04",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/sub9-20.png"
+      "published": "2026-12-20T03:06:33",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261220-486096-header.jpg"
     },
     {
-      "title": "『ブルアカ』新生徒「マミ」（CV：宮松芽叶）と「イクミ」（CV：山根綺）が12月23日に登場。ニコ（CV：浅見春那）とナグサ（CV：佐倉薫）のASMRも発売決定",
-      "url": "https://news.denfaminicogamer.jp/news/2612192e",
-      "source": "電ファミニコゲーマー",
+      "title": "3D版ヴァンサバ『Megabonk』作者の正体、実は人気ゲーム開発系YouTuberだった。名前を隠して大ヒット、もう「知名度のおかげ」とは言わせない",
+      "url": "https://automaton-media.com/articles/newsjp/20261221-486236/",
+      "source": "Automaton",
       "category": "other",
       "importance": "high",
-      "published": "2026-12-19T10:31:02",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HZ5TTvibIAAw1Ds.jpg"
+      "published": "2026-12-21T02:24:55",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261221-486236-header.jpg"
     },
     {
-      "title": "東映の新作特撮『鉄火ノ超理人 メシアガレイド』登場ヒーローなどの詳細解禁！メイン脚本は『コードギアス 反逆のルルーシュ』『機動戦士ガンダム 水星の魔女』などを手がけてきた大河内一楼氏",
-      "url": "https://news.denfaminicogamer.jp/news/261220a",
-      "source": "電ファミニコゲーマー",
+      "title": "墓守生活ゲーム『Graveyard Keeper』24時間限定で無料配布中、Epic Gamesストアにて。定価1980円のゲーム",
+      "url": "https://automaton-media.com/articles/newsjp/20261221-486213/",
+      "source": "Automaton",
       "category": "other",
-      "importance": "normal",
-      "published": "2026-12-20T01:53:52",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HZ7XGCwaMAAo9wk.jpg"
+      "importance": "high",
+      "published": "2026-12-20T16:00:19",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261221-486213-header.jpg"
     },
     {
-      "title": "『ウマ娘』「ライスシャワー」のキャストドールが可愛すぎる。12月29日18時から数量限定で受注開始",
-      "url": "https://news.denfaminicogamer.jp/news/2612192i",
-      "source": "電ファミニコゲーマー",
+      "title": "SF終末世界ADV『1000xRESIST』24時間限定で無料配布中、Epic Gamesストアにて。「圧倒的に好評」博す作品が貰える",
+      "url": "https://automaton-media.com/articles/newsjp/20261220-486138/",
+      "source": "Automaton",
       "category": "other",
-      "importance": "normal",
-      "published": "2026-12-19T16:20:44",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/pop03_photo02.jpg"
+      "importance": "high",
+      "published": "2026-12-19T16:00:04",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261220-486138-header.jpg"
     },
     {
-      "title": "【12/20限定】『ちいかわ』『ドリフターズ』『亜人』がKindleで50%ポイント還元セール中",
-      "url": "https://news.denfaminicogamer.jp/news/2612202j",
-      "source": "電ファミニコゲーマー",
+      "title": "PS5/PS4向け「Big Winter Sale」開幕。『FFレゾナンス』が初セール、『バイオハザード レクイエム』『エースコンバット8』など今年の代表作もいろいろお安い",
+      "url": "https://automaton-media.com/articles/newsjp/20261221-486245/",
+      "source": "Automaton",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-19T15:38:54",
-      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/A_35.jpg"
+      "published": "2026-12-21T02:58:50",
+      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261221-486245-header.jpg"
+    },
+    {
+      "title": "全部は引き受けない。発足5年を迎えたTencentのLevel Infiniteはスタジオが求めるぶんだけ手を貸す［インタビュー］",
+      "url": "https://www.4gamer.net/games/607/G060786/20261217033/",
+      "source": "4Gamer.net",
+      "category": "other",
+      "importance": "high",
+      "published": "2026-12-21T02:15:00",
+      "image": "https://www.4gamer.net/games/607/G060786/20261217033/SS/001.jpg"
     },
     {
       "title": "不死の少女の記憶を追体験し，1000年にわたって隠されてきた真実に迫る。終末後の世界を描くSFアドベンチャー「1000xRESIST」，Epic Games Storeで無料配布中",
@@ -111,22 +84,103 @@
       "image": "https://www.4gamer.net/games/983/G098383/20261219004/SS/024.webp"
     },
     {
-      "title": "「Heroes of Might and Magic: Olden Era」，今年最後の大規模アップデートを実施。新マップや新ドラゴン，多数のアーティファクトなどが登場",
-      "url": "https://www.4gamer.net/games/833/G083384/20261219008/",
+      "title": "「封神演義 逆命承天」，藤崎 竜氏が描き下ろした新ボス「龍王」を公開。太公望の弟子となる主人公・桃辰役は戸谷菊之介さんに",
+      "url": "https://www.4gamer.net/games/041/G104118/20261221004/",
       "source": "4Gamer.net",
       "category": "other",
-      "importance": "high",
-      "published": "2026-12-19T03:32:45",
-      "image": "https://www.4gamer.net/games/833/G083384/20261219008/SS/002.jpg"
+      "importance": "normal",
+      "published": "2026-12-21T02:42:53",
+      "image": "https://www.4gamer.net/games/041/G104118/20261221004/SS/001.jpg"
     },
     {
-      "title": "ゲームが完成しなくてもいいゲームジャムを。インディーゲームの文化祭「MIxJAM SHIBUYA」が本気で作る“目的のない場所”とは［インタビュー］",
-      "url": "https://www.4gamer.net/games/991/G999110/20261216003/",
-      "source": "4Gamer.net",
+      "title": "【全5回・第1回】『ドロヘドロ Season2』林監督の求める画をどう実現する？ 制作体制とキャラクターモデルの進化 - 特集",
+      "url": "https://cgworld.jp/article/202612-dorohedoro-1.html",
+      "source": "CGWORLD",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-21T01:30:00",
+      "image": "https://cgworld.jp/interview/images/202612-dorohedoro/subsc_banner.jpg"
+    },
+    {
+      "title": "COYOTE、技術ブログ更新　After Effectsによるオーラテクスチャの制作方法とエフェクト制作における色のグラデーションを解説 - ニュース",
+      "url": "https://cgworld.jp/flashnews/01-202612-COYOTEblog.html",
+      "source": "CGWORLD",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-20T23:31:59",
+      "image": "https://cgworld.jp/flashnews/assets_c/2026/12/COYOTEblog-01-thumb-1920x1080-92636.jpg"
+    },
+    {
+      "title": "中世の“墓地運営”シミュレーションゲーム『Graveyard Keeper』がEpic Games Storeにて無料配布中。12月22日1時までの期間限定",
+      "url": "https://news.denfaminicogamer.jp/news/261221e",
+      "source": "電ファミニコゲーマー",
       "category": "other",
       "importance": "high",
-      "published": "2026-12-19T03:00:00",
-      "image": "https://www.4gamer.net/games/991/G999110/20261216003/SS/020.jpg"
+      "published": "2026-12-21T01:08:39",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/graveyard-keeper-lk94m-1.webp"
+    },
+    {
+      "title": "海上サバイバルゲーム『Raft』の次期拡張コンテンツ「The Deep」発表、2027年初頭に配信へ。潜水鐘で深海に潜り、海の中に存在する街や謎の施設を冒険する",
+      "url": "https://news.denfaminicogamer.jp/news/261220p",
+      "source": "電ファミニコゲーマー",
+      "category": "other",
+      "importance": "high",
+      "published": "2026-12-20T07:32:29",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/Raft_-The-Deep-Expansion-Reveal-Trailer-0-0-31.jpeg"
+    },
+    {
+      "title": "TVアニメ『ひだまりスケッチ』20周年プロジェクト始動！2027年1月10日より第1期再放送、「ひだまりラジオ」も復活",
+      "url": "https://news.denfaminicogamer.jp/news/261221f",
+      "source": "電ファミニコゲーマー",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-21T01:26:24",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/HZ-4qkFa8AEhp8E.jpg"
+    },
+    {
+      "title": "“狼ママ”と愛らしすぎる子どもたちを育てるゲーム『Family Time』が2027年1月21日に発売へ。どんどん増える子どもたちをお世話できないとママに殺されるハードな設定の注目作",
+      "url": "https://news.denfaminicogamer.jp/news/2612202a",
+      "source": "電ファミニコゲーマー",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-20T14:45:02",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/ss_245d7c524a29952285cc3624f98fd0654059d07d.1920x1080.jpg"
+    },
+    {
+      "title": "『そろそろ寿司を食べないと死ぬぜ！』シリーズ最新作『ジ・アース』は最大4人プレイのオンライン対戦モードを収録。真の“寿司を愛する者”を決める戦いの幕開け",
+      "url": "https://news.denfaminicogamer.jp/news/261220z",
+      "source": "電ファミニコゲーマー",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-20T13:20:02",
+      "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/9d41f24d8fe968c79bd3364ac7d9a0a5.jpg"
+    },
+    {
+      "title": "『紅の砂漠』有料DLC「未知なる旅路」は200時間遊んだ世界をさらに底なしのものに 広大な海への進出と後日談に加え、幅広い新要素を詰め込んだ大満足の拡張コンテンツ",
+      "url": "https://jp.ign.com/crimson-desert/84830/dlc200",
+      "source": "IGN Japan",
+      "category": "other",
+      "importance": "high",
+      "published": "2026-12-20T03:00:30",
+      "image": "https://sm.ign.com/ign_jp/screenshot/default/image021_4bkc.png"
+    },
+    {
+      "title": "スペイン・カタルーニャ州のゲームスタジオ、50％が「日本語にも対応する」と回答。州政府と業界団体「DEV」が調査",
+      "url": "https://gamemakers.jp/article/2026_12_20_154386/",
+      "source": "ゲームメーカーズ",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-20T01:58:15",
+      "image": null
+    },
+    {
+      "title": "ChatGPTの新機能「Skydive」、Windows版デスクトップアプリでも提供開始。日本時間1/3（日）午前3時まで、Plus・Business Standardのプランでも週1時間無料",
+      "url": "https://gamemakers.jp/article/2026_12_19_154627/",
+      "source": "ゲームメーカーズ",
+      "category": "other",
+      "importance": "normal",
+      "published": "2026-12-19T06:30:39",
+      "image": null
     },
     {
       "title": "Googleが高速で低コストの新AIモデル「Gemini Helium」発表、前モデルHydrogenと同等の知能で出力トークン4割減",
@@ -156,15 +210,6 @@
       "image": "https://www.gamebusiness.jp/imgs/ogp_f/210144.png"
     },
     {
-      "title": "MistralがNVIDIAと共同開発のオープンウェイト「Mistral 5」をプレビュー公開、GPU 1基で動く950億パラメータのNanoと4220億のFlash",
-      "url": "https://www.gamebusiness.jp/article/2026/12/19/29231.html",
-      "source": "GameBusiness.jp",
-      "category": "other",
-      "importance": "high",
-      "published": "2026-12-18T22:00:03",
-      "image": "https://www.gamebusiness.jp/imgs/ogp_f/210049.jpg"
-    },
-    {
       "title": "にゃるら氏Discordサーバーまさかの復活！参加者の“違反”認定も運営側が取り除く。約2万人が巻き込まれていた",
       "url": "https://www.gamebusiness.jp/article/2026/12/20/29246.html",
       "source": "GameBusiness.jp",
@@ -174,85 +219,13 @@
       "image": "https://www.gamebusiness.jp/imgs/ogp_f/210179.png"
     },
     {
-      "title": "SF終末世界ADV『1000xRESIST』24時間限定で無料配布中、Epic Gamesストアにて。「圧倒的に好評」博す作品が貰える",
-      "url": "https://automaton-media.com/articles/newsjp/20261220-486138/",
-      "source": "Automaton",
-      "category": "other",
-      "importance": "high",
-      "published": "2026-12-19T16:00:04",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261220-486138-header.jpg"
-    },
-    {
-      "title": "上級騎士なるにぃ氏、クラファン5000万円集めた開発難航ゲーム『誓いノ淵』の“開発中止”を発表。「ゲーム制作は諦めない」と再起誓うも、発表タイミングなどには非難相次ぐ",
-      "url": "https://automaton-media.com/articles/newsjp/20261219-486088/",
-      "source": "Automaton",
-      "category": "other",
-      "importance": "high",
-      "published": "2026-12-19T06:16:17",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261219-486088-header.jpg"
-    },
-    {
-      "title": "『ヴァンサバ』スピンオフ・マルチ対戦アクション『Vampire Party』、Steamにて48時間限定で無料配布中。ちょっと早めの“クリスマスプレゼント”",
-      "url": "https://automaton-media.com/articles/newsjp/20261219-486064/",
-      "source": "Automaton",
-      "category": "other",
-      "importance": "high",
-      "published": "2026-12-19T03:54:14",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261219-486064-header.jpg"
-    },
-    {
-      "title": "新たなデッキ構築大型RPG『ミリアサンズ』発表。能登麻美子さん出演、ケモミミ騎士や目隠れ女王も出てくるフェチ濃いめ重厚ファンタジー",
-      "url": "https://automaton-media.com/articles/newsjp/20261218-486004/",
-      "source": "Automaton",
-      "category": "other",
-      "importance": "high",
-      "published": "2026-12-19T03:00:00",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261218-486004-header.jpg"
-    },
-    {
-      "title": "イカダ漂流サバイバル『Raft』大型拡張「The Deep」発表、2027年初頭リリースへ。新たな舞台は海の底、危険と隣り合わせな沈没遺構探索",
-      "url": "https://automaton-media.com/articles/newsjp/raft-20261219-486057/",
-      "source": "Automaton",
-      "category": "other",
-      "importance": "high",
-      "published": "2026-12-19T02:17:28",
-      "image": "https://automaton-media.com/wp-content/uploads/2026/12/raft-20261219-486057-header.jpg"
-    },
-    {
-      "title": "InnoViewの23.8インチ大型モバイルモニター「PM608-01B」がAmazonにて21%オフでタイムセール中",
-      "url": "https://jp.ign.com/gaming-device/84844/innoview238pm608-01bamazon21",
-      "source": "IGN Japan",
+      "title": "『Judas』開発中の『バイオショック』クリエイター、AIはデバッグのような客観的作業向きと語る。「楽しいかどうかは全く理解できていない」",
+      "url": "https://www.gamebusiness.jp/article/2026/12/19/29243.html",
+      "source": "GameBusiness.jp",
       "category": "other",
       "importance": "normal",
-      "published": "2026-12-18T07:57:40",
-      "image": "https://sm.ign.com/ign_jp/screenshot/default/1_antj.png"
-    },
-    {
-      "title": "Clutch - December 2026 Screenshots",
-      "url": "https://jp.ign.com/maverick-games-open-world-driving-project/84857/clutch-december-2026-screenshots",
-      "source": "IGN Japan",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-18T04:52:30",
-      "image": "https://sm.ign.com/ign_jp/gallery/c/clutch-dec/clutch-december-2026-screenshots_entv.jpg"
-    },
-    {
-      "title": "After Effects用パーティクルシミュレータ「Spatium」リリース　物理法則に従う火花、火の粉、ポータル、呪文などをGPUで高速シミュレート - ニュース",
-      "url": "https://cgworld.jp/flashnews/01-202612-AE-Spatium.html",
-      "source": "CGWORLD",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-18T03:24:20",
-      "image": "https://cgworld.jp/flashnews/assets_c/2026/12/3daadf47d9797498f7e5c6d667ad9a2ee176cf20-thumb-1920x1080-92606.jpg"
-    },
-    {
-      "title": "CGWORLD vol.342（2027年2月号）『楽園追放 心のレゾナンス』特集号を先行告知！ - ニュース",
-      "url": "https://cgworld.jp/flashnews/cgw342-pr.html",
-      "source": "CGWORLD",
-      "category": "other",
-      "importance": "normal",
-      "published": "2026-12-18T03:00:00",
-      "image": "https://cgworld.jp/flashnews/assets_c/2026/12/web_342_infobanner_before-thumb-1000x563-92604.jpg"
+      "published": "2026-12-19T12:00:03",
+      "image": "https://www.gamebusiness.jp/imgs/ogp_f/210157.jpg"
     }
   ]
 }
